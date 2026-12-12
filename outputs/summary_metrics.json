@@ -1,0 +1,52 @@
+{
+  "validation": {
+    "sessions_rows": 12480,
+    "page_views_rows": 32789,
+    "date_min": "2026-10-01",
+    "date_max": "2026-10-31",
+    "null_sessions_cells": 0,
+    "null_page_views_cells": 0,
+    "unmatched_sessions": 0,
+    "pages_viewed_mismatches": 0,
+    "engagement_time_mismatches": 0,
+    "purchase_confirmation_mismatches": 0,
+    "is_valid": true
+  },
+  "kpis": {
+    "date_range": "1-31 October 2026",
+    "source": "VirtualWorks practice traffic data, October 2026",
+    "users": 6439,
+    "sessions": 12480,
+    "page_views": 32789,
+    "pages_per_session": 2.627323717948718,
+    "engaged_sessions": 9587,
+    "avg_engagement_time_sec": 102.8891826923077,
+    "avg_engagement_time_formatted": "102.89 s (1m 43s)",
+    "engagement_rate": 0.7681891025641026,
+    "bounce_rate": 0.23181089743589745,
+    "purchases": 651,
+    "conversion_rate": 0.05216346153846154,
+    "total_revenue_inr": 562632,
+    "avg_order_value_inr": 864.258064516129
+  },
+  "recommendations": [
+    {
+      "id": "1.",
+      "recommendation": "Fix mobile payment friction (add one-tap UPI/wallet express checkout, autofill OTP/cards, and simplify mobile payment form fields).",
+      "number_behind_it": "1-31 Oct 2026: Mobile drives 64.47% of sessions (8,046), yet only 46.69% of mobile payment sessions confirm an order (339/726, 387 drop-offs) vs 79.08% on desktop; overall mobile conversion is 4.21% vs desktop 7.64%.",
+      "expected_effect": "Closing half the payment-completion gap (to 62.9%) would yield ~118 additional orders/month (~INR 100,004 incremental revenue at mobile AOV INR 847)."
+    },
+    {
+      "id": "2.",
+      "recommendation": "Improve Product-to-Cart conversion with sticky mobile/desktop Add-to-Cart CTAs, clear delivery/bundle pricing above the fold, and one-click cart previews.",
+      "number_behind_it": "1-31 Oct 2026: 7,291 sessions reached a product page, but only 3,018 reached /cart (41.39% continuation; 58.61% / 4,273 sessions dropped off\u2014the largest single-step drop in the funnel).",
+      "expected_effect": "Lifting Product-to-Cart continuation by 5 percentage points (from 41.4% to 46.4%) would bring ~365 extra sessions into the cart funnel."
+    },
+    {
+      "id": "3.",
+      "recommendation": "Embed inline product cards/CTAs on high-traffic blog landing pages and reallocate growth budget toward high-intent Paid Search.",
+      "number_behind_it": "1-31 Oct 2026: Blog landing pages draw 2,730 sessions with high reading time (117.1s) but a 32.49% bounce rate and only 2.93% conversion; meanwhile Paid Search converts at 6.69% (81.61% engagement) across 1,180 sessions.",
+      "expected_effect": "Reducing blog bounce rate toward the site average (23.18%) and converting 1% more blog readers to product buyers adds ~27 orders/month while scaling Paid Search amplifies the highest-converting acquisition channel."
+    }
+  ]
+}
